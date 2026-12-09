@@ -50,13 +50,13 @@ $result = $statement->fetchAll(PDO::FETCH_OBJ);
 <body>
     <div class="container mt-3">
         <div class="row">
-            <div class="col-md-6">
-                <h3>Top 5 Hoogste achtbanen van Europa</h3>
+            <div class="col-md-10">
+                <h3 class="text-center">Top 5 Hoogste achtbanen van Europa</h3>
             </div>
         </div>
 
         <div class="row justify-content-center">
-            <div class="col-8">
+            <div class="col-10">
                 <!-- Tabel met de hoogste achtbanen -->
                 <table class="table table-striped table-hover align-middle">
                     <thead class="table-dark">
@@ -76,18 +76,10 @@ $result = $statement->fetchAll(PDO::FETCH_OBJ);
                             <td><?= $rollercoaster->AmusementPark ?></td>
                             <td><?= $rollercoaster->Country ?></td>
                             <td><?= $rollercoaster->Topspeed ?></td>
-                            <td><?= $rollercoaster->Height ?></td>
-                            <td><?= $rollercoaster->YOFC ?></td>
+                            <td class="text-center"><?= $rollercoaster->Height ?></td>
+                            <td class="text-center"><?= $rollercoaster->YOFC ?></td>
                         </tr>
                     <?php endforeach; ?>
-                    <tr>
-                        <th></th>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                    </tr>
                 </tbody>
             </table>
         </div>
